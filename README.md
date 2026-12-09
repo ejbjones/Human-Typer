@@ -8,5 +8,6 @@ Press SHIFT+ENTER
 Type END and press Enter
 At this point you will only have ~10 seconds before it starts typing select your text box before that happens.
 To Cancel the program early bring your cursor to the top right of your screen
+
 **__Additional Features__**
 You will be able to change the settings of the program by pressing F1 or CTRL + SHIFT + S
